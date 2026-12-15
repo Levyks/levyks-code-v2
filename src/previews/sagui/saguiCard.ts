@@ -61,7 +61,13 @@ async function fetchBytes(url: string): Promise<Uint8Array> {
 function readColors(): Uint32Array {
   const tokens = ['background', 'side', 'hover', 'line', 'text', 'muted', 'accent', 'on-accent'];
   const styles = getComputedStyle(document.documentElement);
-  return Uint32Array.from(tokens, (token) => parseInt(styles.getPropertyValue(`--${token}`).trim().slice(1), 16));
+  return Uint32Array.from(tokens, (token) => parseHexColor(styles.getPropertyValue(`--${token}`).trim()));
+}
+
+/** Understands `#fff` too, because that is what the build turns `#ffffff` into. */
+export function parseHexColor(color: string): number {
+  const digits = color.slice(1);
+  return parseInt(digits.length === 3 ? digits.replace(/./g, '$&$&') : digits, 16);
 }
 
 // Hot reloading would start a second app, which is not possible. Only affects development.

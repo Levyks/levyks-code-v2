@@ -1424,9 +1424,9 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "sagui"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "648f20ed496d82f657b8c04262ea7f4414627d8fdb07681fe3ed591f594df8e8"
+checksum = "750709cb9617e2d59b1a6e64d2c07b339f10c0e99b6ad75465d8a67054155ad8"
 dependencies = [
  "sagui-core",
  "sagui-sw",
@@ -1444,9 +1444,9 @@ dependencies = [
 
 [[package]]
 name = "sagui-core"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12870b418734fd5a314db179ec2d62150ca4e3f49c26342926dad6bf56d365cb"
+checksum = "98d6ca5793b5f11272e0ab43b1c6059576e754f083d37a915a283794b780b46c"
 dependencies = [
  "bitflags 2.13.2",
  "kurbo",
@@ -1458,9 +1458,9 @@ dependencies = [
 
 [[package]]
 name = "sagui-sw"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0a5cc05be1d034185edd9e1b4874ad24e2b1a241737a219e72d955652c328bbc"
+checksum = "0668778773b67449b8734f37cefc01bdac5ee016cb298fdf9ca1bf773b5332fb"
 dependencies = [
  "bytemuck",
  "rustc-hash",
@@ -1472,9 +1472,9 @@ dependencies = [
 
 [[package]]
 name = "sagui-widgets"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f4f3485324f6302d6f8142fc59084ecf9b4884966f183c8a1b6daa29b5033a8d"
+checksum = "6a1bf916b8d8a51be566380a6d801e2140011419edf10cd00498e3e517e2c14b"
 dependencies = [
  "rustc-hash",
  "sagui-core",
@@ -1483,9 +1483,9 @@ dependencies = [
 
 [[package]]
 name = "sagui-winit"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5601a9c4484570d13935dc069e30b98f5cc8c1de5a6942a9476e2c322cd66c98"
+checksum = "0153193e5856bfe9c3bf29491ce1693a7d0ad46ffd47d213f4a229e2dc1e3427"
 dependencies = [
  "arboard",
  "sagui-core",

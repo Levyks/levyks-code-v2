@@ -9,11 +9,12 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-sagui = { version = "0.3.1", default-features = false, features = ["winit", "sw", "locale-en"] }
+sagui = { version = "0.3.2", default-features = false, features = ["winit", "sw", "locale-en"] }
 wasm-bindgen = "0.2"
 
 [profile.release]
-opt-level = "z"
+# Every pixel is drawn on the CPU, and phones have a lot of them.
+opt-level = 3
 lto = "fat"
 codegen-units = 1
 panic = "abort"
