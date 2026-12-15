@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Levy Barbosa, software developer from Fortaleza, Brazil. This portfolio is an IDE that does not exist." />
+    <meta name="theme-color" content="#11101d" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Levyks Code</title>
+    <script>
+      // Applied before first paint, so light theme users are not flashed with darkness. The other way around would be worse.
+      try {
+        document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('levyks:preferences')).theme;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

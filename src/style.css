@@ -1,0 +1,165 @@
+/* Theme tokens. Dark is the default, as it should be. */
+:root {
+  color-scheme: dark;
+  --background: #1d1c2f;
+  --side: #171626;
+  --top: #11101d;
+  --line: #36345a;
+  --hover: #2b2947;
+  --text: #dddcf4;
+  --muted: #9c9ac2;
+  --accent: #b9a3ff;
+  --on-accent: #1a1730;
+  --pink: #f39ac7;
+  --blue: #8ab4ff;
+  --green: #a6da9b;
+  --peach: #f7b98a;
+
+  --row-height: 28px;
+  --control-height: 30px;
+  --status-height: 26px;
+  --image-size: 120px;
+
+  /* One variable font for everything. These are values for `font-variation-settings`. */
+  --sans: 'MONO' 0, 'CASL' 0;
+  --mono: 'MONO' 1, 'CASL' 0;
+  --casual: 'MONO' 0, 'CASL' 1;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --background: #ffffff;
+  --side: #f4f2fc;
+  --top: #e6e2f6;
+  --line: #cbc5e6;
+  --hover: #e4dff7;
+  --text: #25223d;
+  --muted: #5d5980;
+  --accent: #6a48d7;
+  --on-accent: #ffffff;
+  --pink: #a8266f;
+  --blue: #2a55c4;
+  --green: #3a6b1f;
+  --peach: #9a5200;
+}
+
+/* Touch screens get larger targets. */
+@media (max-width: 760px), (max-height: 500px) {
+  :root {
+    --row-height: 44px;
+    --control-height: 44px;
+    --status-height: 44px;
+    --image-size: 88px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  scrollbar-color: var(--line) transparent;
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--background);
+  color: var(--text);
+  font: 13px / 1.4 'Recursive Variable', ui-monospace, monospace;
+  font-variation-settings: var(--sans);
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-variation-settings: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Menus are rendered in portals, outside of the components that open them. */
+.menu {
+  z-index: 10;
+  min-width: 210px;
+  padding: 6px 0;
+  border: 1px solid var(--line);
+  background: var(--side);
+  box-shadow: 0 12px 28px rgb(0 0 0 / 0.35);
+}
+
+.menu-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--control-height);
+  padding: 0 14px 0 32px;
+  color: var(--text);
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.menu-item[data-highlighted] {
+  outline: none;
+  background: var(--hover);
+}
+
+.menu-item[data-disabled] {
+  color: var(--muted);
+  opacity: 0.6;
+  cursor: default;
+}
+
+.menu-check {
+  position: absolute;
+  left: 12px;
+  color: var(--accent);
+}
+
+.menu-separator {
+  height: 1px;
+  margin: 6px 0;
+  background: var(--line);
+}
+
+@media (max-width: 760px), (max-height: 500px) {
+  /* Nothing hovers on touch screens, so presses give the feedback instead. */
+  :is(button, a, [role='treeitem']):active {
+    opacity: 0.7;
+  }
+}

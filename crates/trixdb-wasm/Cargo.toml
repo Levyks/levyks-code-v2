@@ -1,0 +1,23 @@
+[package]
+name = "trixdb-wasm"
+description = "TrixDB for the playground in the portfolio, compiled to WebAssembly"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+trixdb = { git = "https://github.com/Levyks/trixdb", rev = "310b2de", default-features = false }
+trixdb-core = { git = "https://github.com/Levyks/trixdb", rev = "310b2de" }
+trixdb-sql = { git = "https://github.com/Levyks/trixdb", rev = "310b2de", default-features = false }
+wasm-bindgen = "0.2"
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
