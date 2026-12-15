@@ -5,7 +5,7 @@ Oi, eu sou o Levy, desenvolvedor de software de **Fortaleza, Brasil**. Tenho {ye
 ## O que eu faço
 De C a Elixir, já passei por muitas linguagens, várias delas por pura curiosidade. Mas é em **Java, C# e Rust** que me sinto em casa.
 
-Boa parte da minha experiência é com **medidores inteligentes de energia e água**: da fabricação e parametrização aos softwares de engenharia e aos sistemas AMI, que fazem a telemetria remota.
+Boa parte da [minha experiência](file:experiences) é com **medidores inteligentes de energia e água**: da fabricação e parametrização aos softwares de engenharia e aos sistemas AMI, que fazem a telemetria remota.
 
 No frontend, **Vue** é a minha primeira escolha, mas também me viro bem com Flutter, React, Svelte, Solid e até Elm (já ouviu falar?).
 

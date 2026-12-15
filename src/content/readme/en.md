@@ -5,7 +5,7 @@ Hi, I'm Levy, a software developer from **Fortaleza, Brazil**. I'm {yearsSince("
 ## What I do
 From C to Elixir, I've been through a lot of languages, many of them out of pure curiosity. But **Java, C# and Rust** are where I feel at home.
 
-Much of my experience is in **smart energy and water meters**: from manufacturing and configuration to engineering software and the AMI systems that handle remote telemetry.
+Much of [my experience](file:experiences) is in **smart energy and water meters**: from manufacturing and configuration to engineering software and the AMI systems that handle remote telemetry.
 
 On the frontend, **Vue** is my first choice, but I'm also comfortable with Flutter, React, Svelte, Solid and even Elm (heard of it?).
 
